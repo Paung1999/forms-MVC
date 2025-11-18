@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <title><%= title %></title>
+    </head>
+
+    <body>
+        <h1><%= title %></h1>
+
+        <% if(locals.users) { %>
+
+            <ul>
+                <% users.forEach(user => { %>
+                     <li><%= user.id %></li>
+                    <li><%= user.firstName %> <%= user.lastName %></li>
+                    <li><%= user.email %></li>
+                    
+                <%}) %>
+            </ul>
+
+        <% } %>
+
+    </body>
+</html>

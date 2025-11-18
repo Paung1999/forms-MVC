@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title><%= title %></title>
+    </head>
+
+    <body>
+        
+        <h1><%= title %></h1>
+
+        <%- include("partials/errors.ejs") %>
+        <form action="/<%= user.id %>/update" method="post">
+            <input type="text" name="firstName" value="<%= user.firstName %>" required>
+            <input type="text" name="lastName" value="<%= user.lastName %>" required>
+            <input type="email" name="email" value="<%= user.email %>" required>
+            <button type="submit">Update user</button>
+        </form>
+
+        <a href="/">Back to home</a>
+    </body>
+</html>
